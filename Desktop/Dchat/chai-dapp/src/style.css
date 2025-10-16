@@ -1,0 +1,104 @@
+/* src/style.css */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.chai-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chai-form div {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.chai-form label {
+  margin-bottom: 0.5rem;
+  color: #ccc;
+}
+
+.chai-form input {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #333;
+  color: white;
+}
+
+.chai-form button {
+  padding: 0.7rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.chai-form button:hover {
+  background-color: #0056b3;
+}
+
+.memos-list {
+  margin-top: 3rem;
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.memo-card {
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #2c2c2c;
+}
+
+.memo-card p {
+  margin: 0.5rem 0;
+  word-wrap: break-word;
+}
+
+.memo-card small {
+  color: #aaa;
+}
+
+.status-message {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 5px;
+  background-color: #444;
+  color: #fff;
+}
+
+.status-message.success {
+  background-color: #28a745; /* Green for success */
+}
